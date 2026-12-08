@@ -1,8 +1,5 @@
 {
   "seen": [
-    "2108995988803187114",
-    "2109282875157688800",
-    "2109597507991093760",
     "2109615071441866973",
     "2109645273849094613",
     "2109947262537519265",
@@ -199,14 +196,14 @@
     "2129908791252787456",
     "2129984284324991023",
     "2130035695612055756",
-    "2130051769497764253"
+    "2130051769497764253",
+    "2130271181060411725",
+    "2130301371710656750",
+    "2130331581956907339"
   ],
   "user_id": "1739103311457079296",
   "x_accounts": {
     "1739103311457079296": [
-      "2108995988803187114",
-      "2109282875157688800",
-      "2109597507991093760",
       "2109615071441866973",
       "2109645273849094613",
       "2109947262537519265",
@@ -403,10 +400,13 @@
       "2129908791252787456",
       "2129984284324991023",
       "2130035695612055756",
-      "2130051769497764253"
+      "2130051769497764253",
+      "2130271181060411725",
+      "2130301371710656750",
+      "2130331581956907339"
     ]
   },
-  "updated_at": "2026-12-08T04:16:13.460687+00:00",
+  "updated_at": "2026-12-08T18:07:47.119655+00:00",
   "youtube_channels": {
     "UCSeYzrPWXjyIBhdk4IuGc-g": [
       "vY9OfUIKOmU",
@@ -592,7 +592,8 @@
       "https://www.wherewindsmeetgame.com/hmt/news/official/Banreport1127.html",
       "https://www.wherewindsmeetgame.com/hmt/news/official/1127patchnotes.html",
       "https://www.wherewindsmeetgame.com/hmt/news/official/1206update.html",
-      "https://www.wherewindsmeetgame.com/hmt/news/official/GildedFoliage.html"
+      "https://www.wherewindsmeetgame.com/hmt/news/official/GildedFoliage.html",
+      "https://www.wherewindsmeetgame.com/hmt/news/official/1210appearance.html"
     ]
   }
 }

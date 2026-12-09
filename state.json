@@ -1,7 +1,5 @@
 {
   "seen": [
-    "2109615071441866973",
-    "2109645273849094613",
     "2109947262537519265",
     "2109977460196377060",
     "2110007656958332962",
@@ -199,13 +197,13 @@
     "2130051769497764253",
     "2130271181060411725",
     "2130301371710656750",
-    "2130331581956907339"
+    "2130331581956907339",
+    "2130633563410436576",
+    "2130662786888085917"
   ],
   "user_id": "1739103311457079296",
   "x_accounts": {
     "1739103311457079296": [
-      "2109615071441866973",
-      "2109645273849094613",
       "2109947262537519265",
       "2109977460196377060",
       "2110007656958332962",
@@ -403,10 +401,12 @@
       "2130051769497764253",
       "2130271181060411725",
       "2130301371710656750",
-      "2130331581956907339"
+      "2130331581956907339",
+      "2130633563410436576",
+      "2130662786888085917"
     ]
   },
-  "updated_at": "2026-12-08T18:07:47.119655+00:00",
+  "updated_at": "2026-12-09T20:39:57.142725+00:00",
   "youtube_channels": {
     "UCSeYzrPWXjyIBhdk4IuGc-g": [
       "vY9OfUIKOmU",
@@ -593,7 +593,9 @@
       "https://www.wherewindsmeetgame.com/hmt/news/official/1127patchnotes.html",
       "https://www.wherewindsmeetgame.com/hmt/news/official/1206update.html",
       "https://www.wherewindsmeetgame.com/hmt/news/official/GildedFoliage.html",
-      "https://www.wherewindsmeetgame.com/hmt/news/official/1210appearance.html"
+      "https://www.wherewindsmeetgame.com/hmt/news/official/1210appearance.html",
+      "https://www.wherewindsmeetgame.com/hmt/news/official/BlossomsinBloomPatchNotes.html",
+      "https://www.wherewindsmeetgame.com/hmt/news/official/BlossomsinBloom.html"
     ]
   }
 }
